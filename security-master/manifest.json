@@ -1,49 +1,49 @@
 {
   "channel": "security-master",
-  "issued": 1796900721408,
+  "issued": 1796987115977,
   "leagues": {
     "nba": {
-      "file": "security-master/nba/2026-12-10.json",
-      "games": 22,
-      "sha256": "56f4cfe9d4e133fcbc8f9fab65a6795331e094d5d76b402bc879be9e4e1f9380",
+      "file": "security-master/nba/2026-12-11.json",
+      "games": 28,
+      "sha256": "836434dd6e50970e8245ab4430553dab4f0c6c6e26d72936f08223cb6e7d92e8",
       "teams": 30,
-      "version": "2026-12-10",
+      "version": "2026-12-11",
       "window": {
-        "from": 1796817600000,
+        "from": 1796904000000,
         "ids": [
-          "nba-2026-12-09",
           "nba-2026-12-10",
           "nba-2026-12-11",
-          "nba-2026-12-12"
+          "nba-2026-12-12",
+          "nba-2026-12-13"
         ],
         "slates": 4,
-        "to": 1797163200000
+        "to": 1797249600000
       }
     },
     "ncaabb": {
-      "file": "security-master/ncaabb/2026-12-10.json",
-      "games": 192,
-      "sha256": "ca1edba9f626080c894d62c4107a25d448e4d0018e1cd5dc04d0f6ab9025338d",
+      "file": "security-master/ncaabb/2026-12-11.json",
+      "games": 174,
+      "sha256": "2914558e5a8be79a6b9471b35f95e217dcf832283f94325c4473c0ec605be659",
       "teams": 365,
-      "version": "2026-12-10",
+      "version": "2026-12-11",
       "window": {
-        "from": 1796817600000,
+        "from": 1796904000000,
         "ids": [
-          "ncaabb-2026-12-09",
           "ncaabb-2026-12-10",
           "ncaabb-2026-12-11",
-          "ncaabb-2026-12-12"
+          "ncaabb-2026-12-12",
+          "ncaabb-2026-12-13"
         ],
         "slates": 4,
-        "to": 1797163200000
+        "to": 1797249600000
       }
     },
     "ncaafb": {
-      "file": "security-master/ncaafb/2026-12-10.json",
+      "file": "security-master/ncaafb/2026-12-11.json",
       "games": 45,
-      "sha256": "56bff7845d537dadf50cbe0dff89565f9fd7d643369cefb86dd309ac233b0b58",
+      "sha256": "7d0aab9dfad52779ebaa77ac3256e65276f0eaec48334cb903f3ee361264ef53",
       "teams": 266,
-      "version": "2026-12-10",
+      "version": "2026-12-11",
       "window": {
         "from": 1796731200000,
         "ids": [
@@ -57,11 +57,11 @@
       }
     },
     "nfl": {
-      "file": "security-master/nfl/2026-12-10.json",
+      "file": "security-master/nfl/2026-12-11.json",
       "games": 63,
-      "sha256": "753b8ec9b544249af39a0953999572f730307dd0c914ab557739956a8fec4995",
+      "sha256": "2164864e271ef349da2af044903c9244fcd4f51c4f852b54a0664f47a7e1c50b",
       "teams": 32,
-      "version": "2026-12-10",
+      "version": "2026-12-11",
       "window": {
         "from": 1796731200000,
         "ids": [
@@ -75,25 +75,25 @@
       }
     },
     "nhl": {
-      "file": "security-master/nhl/2026-12-10.json",
-      "games": 31,
-      "sha256": "df1145e9bea7100cdfc0689ba13c57ead5d934501219d0a8bb8df14292919d0a",
+      "file": "security-master/nhl/2026-12-11.json",
+      "games": 32,
+      "sha256": "c6c23c1bc669c366e6f833cadcc569aba08ea2d68020a61021008ad44c6d1873",
       "teams": 32,
-      "version": "2026-12-10",
+      "version": "2026-12-11",
       "window": {
-        "from": 1796817600000,
+        "from": 1796904000000,
         "ids": [
-          "nhl-2026-12-09",
           "nhl-2026-12-10",
           "nhl-2026-12-11",
-          "nhl-2026-12-12"
+          "nhl-2026-12-12",
+          "nhl-2026-12-13"
         ],
         "slates": 4,
-        "to": 1797163200000
+        "to": 1797249600000
       }
     }
   },
   "publish_hour_mt": 4,
   "schema": 1,
-  "version": "2026-12-10"
+  "version": "2026-12-11"
 }
